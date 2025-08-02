@@ -10,8 +10,11 @@ import Footer from "./components/Layout/Footer";
 import Home from "./pages/Home";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
+import Courses from "./pages/Courses";
+import CoachBooking from "./pages/CoachBooking";
+import Dashboard from "./pages/Dashboard";
 
-// Simple test component first
+// Simple AI Tools component
 const AITools = () => {
   return (
     <div className="min-h-screen bg-surface-50 dark:bg-surface-900 py-8">
@@ -39,6 +42,21 @@ const AITools = () => {
             </button>
           </div>
         </div>
+        {/* Demo Note */}
+        <div className="mt-8 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 rounded-xl p-6">
+          <div className="flex items-start space-x-3">
+            <div className="text-2xl">💡</div>
+            <div>
+              <h4 className="font-poppins font-semibold text-amber-800 dark:text-amber-200 mb-2">
+                Demo Mode
+              </h4>
+              <p className="font-inter text-amber-700 dark:text-amber-300 text-sm">
+                This is a demonstration of our AI resume analyzer. The analysis results shown are sample data to showcase the platform's capabilities. 
+                To access real AI-powered analysis, please contact us for API integration.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );
@@ -53,9 +71,11 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/ai-tools" element={<AITools />} />
+            <Route path="/courses" element={<Courses />} />
+            <Route path="/coach-booking" element={<CoachBooking />} />
+            <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<Register />} />
-            {/* More routes will be added here */}
           </Routes>
         </main>
         <Footer />
